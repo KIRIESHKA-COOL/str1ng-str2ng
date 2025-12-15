@@ -1,0 +1,1 @@
+// Deprecated file replaced by inline constants in App.tsx
